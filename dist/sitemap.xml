@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.example.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://www.example.com/refrigerator-repair/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.example.com/sub-zero-repair/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.example.com/wolf-appliance-repair/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.example.com/thermador-appliance-repair/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.example.com/miele-appliance-repair/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.example.com/dishwasher-repair/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.example.com/oven-repair/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.example.com/wine-cooler-repair/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.example.com/yacht-appliance-repair/</loc><priority>0.8</priority></url>
+</urlset>

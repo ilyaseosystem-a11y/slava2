@@ -1,0 +1,10 @@
+{
+  "siteUrl": "https://www.example.com",
+  "businessName": "TERMOCOOL LLC",
+  "brandLine": "TERMOCOOL — TECHNICAL SERVICE",
+  "phoneDisplay": "(305) 954-9925",
+  "phoneHref": "+13059549925",
+  "phoneFull": "+1 (305) 954-99-25",
+  "googleProfileUrl": "https://www.google.com/maps/place/Termocool+LLC/@25.9617054,-80.1484504,17z/data=!3m1!4b1!4m6!3m5!1s0x88d9ad9fe2c42f49:0x2e313c1540ac57a0!8m2!3d25.9617054!4d-80.1484504!16s%2Fg%2F11xh3nqggf",
+  "geo": { "lat": 25.9617054, "lng": -80.1484504 }
+}
